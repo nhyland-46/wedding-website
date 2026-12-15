@@ -42,20 +42,34 @@ export const images = {
     credit: 'Illustration created for this site',
   },
   orangerie: {
-    src: '/images/orangerie-poster.png',
-    alt: 'Vintage poster illustration of a glass garden orangerie glowing at golden hour, surrounded by flower beds with the Wasatch foothills behind',
-    credit: 'Illustration created for this site',
+    src: '/images/real/red-butte-path.png',
+    alt: 'A winding path through flower beds at Red Butte Garden with Red Butte peak rising against a blue sky',
+    credit: 'Red Butte Garden',
   },
-  // Swap this for the real photo of the Hylands: drop it in /public/images and update src + alt.
+  orangerieInterior: {
+    src: '/images/real/orangerie-interior.png',
+    alt: 'Inside the Orangerie: tall glass walls, potted trees, and round tables set with white linens and wooden chairs',
+    credit: 'Red Butte Garden',
+  },
+  redButteSunset: {
+    src: '/images/real/red-butte-sunset.png',
+    alt: 'Red Butte Garden at sunset, the peak glowing pink above a waterfall, lilies, and tall grasses',
+    credit: 'Red Butte Garden',
+  },
   inLaws: {
-    src: '/images/boston-postcard.png',
-    alt: 'Vintage postcard illustration of Boston brownstones, a gas street lamp, and the harbor',
-    credit: 'Illustration created for this site',
+    src: '/images/real/hyland-family.png',
+    alt: 'The Hyland family, eight of them, smiling in a row in a Boston backyard in front of a wooden fence',
+    credit: 'Family photo',
   },
   kilby: {
-    src: '/images/kilby-show.png',
-    alt: 'A tiny all-ages indie show at night under string lights, the crowd dancing in front of a low stage',
-    credit: 'Temporary image, replace with your own',
+    src: '/images/real/kilby-entrance.png',
+    alt: 'The entrance to Kilby Court, a corrugated metal shed with a Welcome to Kilby Court sign and a sticker-covered door',
+    credit: 'Kilby Court',
+  },
+  kilbyCourtyard: {
+    src: '/images/real/kilby-courtyard.png',
+    alt: 'The Kilby Court courtyard with a sticker-covered red bench, a fire pit, and the bright blue merch shed under the trees',
+    credit: 'Kilby Court',
   },
   usLogHaven: {
     src: '/images/us/log-haven.webp',
@@ -108,9 +122,9 @@ export const images = {
     credit: 'Scott Catron / Wikimedia Commons, CC BY-SA 2.0',
   },
   coffee: {
-    src: '/images/coffee-pour.jpg',
-    alt: 'A barista making pour-over coffee in a neighborhood cafe',
-    credit: 'Temporary image, replace with your own',
+    src: '/images/real/slc-latte.png',
+    alt: 'A latte with fern-shaped foam art in a white cup and saucer at a Salt Lake coffee shop',
+    credit: 'Salt Lake coffee',
   },
 } satisfies Record<string, SiteImage>
 
@@ -195,7 +209,7 @@ export const caseForUtah = {
     {
       title: 'The Music & Culture',
       body: 'Kilby Court, neighborhood restaurants, breweries, patios, and local shops. So much more than people give it credit for.',
-      image: images.kilby,
+      image: images.kilbyCourtyard,
     },
     {
       title: 'The Sports',

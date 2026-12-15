@@ -50,6 +50,27 @@ export function Wedding() {
                 {p}
               </p>
             ))}
+            <ul className="mt-4 grid grid-cols-2 gap-5" aria-label="The Orangerie and Red Butte Garden">
+              {[
+                { image: images.orangerieInterior, caption: 'Inside the Orangerie', tilt: '-rotate-2' },
+                { image: images.redButteSunset, caption: 'The garden at golden hour', tilt: 'rotate-2' },
+              ].map((p) => (
+                <li key={p.image.src} className={p.tilt}>
+                  <figure className="flex flex-col gap-2 bg-basin p-2 pb-3 shadow-[8px_8px_0_var(--canyon)]">
+                    <div className="vintage-print relative aspect-[4/5] overflow-hidden">
+                      <Image
+                        src={p.image.src || '/placeholder.svg'}
+                        alt={p.image.alt}
+                        fill
+                        sizes="(min-width: 768px) 22vw, 45vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <figcaption className="editorial text-base text-primary">{p.caption}</figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
           </Reveal>
 
           <Reveal delay={150} className="flex flex-col gap-8 md:col-span-5 md:col-start-8">

@@ -32,7 +32,7 @@ export function Delegation() {
           <div className="relative md:col-span-5">
             <Reveal variant="image" className="relative md:-rotate-2">
               <figure className="flex flex-col gap-3 bg-basin p-3 pb-5 shadow-[0_22px_44px_-20px_color-mix(in_oklab,var(--wasatch)_60%,transparent)] ring-1 ring-primary/10">
-                <div className="vintage-print relative aspect-[4/5] overflow-hidden">
+                <div className="vintage-print relative aspect-[10/7] overflow-hidden">
                   <Image
                     src={images.inLaws.src || '/placeholder.svg'}
                     alt={images.inLaws.alt}
