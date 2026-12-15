@@ -60,6 +60,11 @@ export const images = {
     alt: 'The Welcome to Kilby Court sign on a snow-covered shed at night, next to the heart-marked load-in door',
     credit: 'Our photo',
   },
+  pergola: {
+    src: '/images/real/red-butte-pergola.png',
+    alt: 'A smiling couple taking a selfie in front of the wisteria-covered stone pergola at Red Butte Garden on a sunny day',
+    credit: 'Our photo',
+  },
   concert: {
     src: '/images/real/concert-disco.png',
     alt: 'A giant disco ball throwing white beams over a band on a blue-lit stage at an outdoor concert',
@@ -95,10 +100,45 @@ export const images = {
     alt: 'Downtown Salt Lake City skyline in front of the snow-covered Wasatch Range',
     credit: 'Invictus323 / Wikimedia Commons, CC BY 4.0',
   },
-  snowbirdTram: {
-    src: '/images/snowbird-tram.jpg',
-    alt: 'The Snowbird aerial tram arriving at Hidden Peak',
-    credit: 'VeggieGarden / Wikimedia Commons, CC BY-SA 4.0',
+  inversionPeaks: {
+    src: '/images/real/inversion-peaks.png',
+    alt: 'Snowy Wasatch peaks rising above a sea of clouds filling the canyon below on a bluebird day',
+    credit: 'Our photo',
+  },
+  zionHike: {
+    src: '/images/real/zion-hike.png',
+    alt: 'Standing on a red rock ledge in Zion with a snow-dusted sandstone cliff and blue sky behind',
+    credit: 'Our photo',
+  },
+  summerCanyon: {
+    src: '/images/real/summer-canyon.png',
+    alt: 'A green alpine canyon in early summer with the last snow clinging to jagged gray peaks',
+    credit: 'Our photo',
+  },
+  skiChute: {
+    src: '/images/real/ski-chute.png',
+    alt: 'Ski tips at the top of a steep powder run, with skiers making turns far below',
+    credit: 'Our photo',
+  },
+  skiRidge: {
+    src: '/images/real/ski-ridge.png',
+    alt: 'A skier in a maroon jacket and green goggles pausing on a snowy ridge under a blue sky',
+    credit: 'Our photo',
+  },
+  hockeyArena: {
+    src: '/images/real/hockey-arena.png',
+    alt: 'A packed arena watching a Utah hockey game from the upper deck, the jumbotron glowing above the ice',
+    credit: 'Our photo',
+  },
+  hockeySelfie: {
+    src: '/images/real/hockey-selfie.png',
+    alt: 'Two friends taking a selfie in the stands at a hockey game, one in a Utah Hockey Club hat',
+    credit: 'Our photo',
+  },
+  jazzGame: {
+    src: '/images/real/jazz-game.png',
+    alt: 'Courtside view of a Utah Jazz game, a shot going up toward the hoop in front of a full crowd',
+    credit: 'Our photo',
   },
   lakeBlanche: {
     src: '/images/lake-blanche.jpg',
@@ -109,11 +149,6 @@ export const images = {
     src: '/images/albion-wildflowers.jpg',
     alt: 'Summer wildflowers blooming in Albion Basin at the top of Little Cottonwood Canyon',
     credit: 'U.S. Forest Service, Intermountain Region / Wikimedia Commons, public domain',
-  },
-  ballpark: {
-    src: '/images/ballpark-sunset.jpg',
-    alt: 'Sunset over a Salt Lake Bees game at the ballpark, mountains on the horizon',
-    credit: 'Scott Catron / Wikimedia Commons, CC BY-SA 2.0',
   },
   coffee: {
     src: '/images/real/coffee-toast.webp',
@@ -183,6 +218,7 @@ export type CaseCard = {
   title: string
   body: string
   image: SiteImage
+  extras?: SiteImage[]
 }
 
 export const caseForUtah = {
@@ -192,8 +228,9 @@ export const caseForUtah = {
   cards: [
     {
       title: 'The Mountains',
-      body: 'The Wasatch are practically in our backyard. A morning hike, a canyon drive, a day at Snowbird.',
-      image: images.snowbirdTram,
+      body: 'The Wasatch are practically in our backyard. A morning hike, a canyon drive, a powder day at Snowbird.',
+      image: images.inversionPeaks,
+      extras: [images.zionHike, images.summerCanyon, images.skiChute, images.skiRidge],
     },
     {
       title: 'The Coffee',
@@ -208,7 +245,8 @@ export const caseForUtah = {
     {
       title: 'The Sports',
       body: 'The Utah Mammoth, the Utah Jazz, and the Salt Lake Bees. Plenty of reasons to cheer on the home team.',
-      image: images.ballpark,
+      image: images.hockeyArena,
+      extras: [images.hockeySelfie, images.jazzGame],
     },
     {
       title: 'The Little Things',

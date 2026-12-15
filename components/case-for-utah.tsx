@@ -41,6 +41,21 @@ export function CaseForUtah() {
                     Exhibit {String.fromCharCode(66 + i)}
                   </span>
                 </div>
+                {card.extras && (
+                  <div className="flex gap-2">
+                    {card.extras.map((extra) => (
+                      <div key={extra.src} className="vintage-print relative aspect-square flex-1 overflow-hidden">
+                        <Image
+                          src={extra.src || '/placeholder.svg'}
+                          alt={extra.alt}
+                          fill
+                          sizes="(min-width: 768px) 12vw, 25vw"
+                          className="film object-cover"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
                 <div className="flex flex-col gap-2 px-2">
                   <h3 className="display text-3xl md:text-4xl">{card.title}</h3>
                   <p className="leading-relaxed text-pretty text-muted-foreground">{card.body}</p>
