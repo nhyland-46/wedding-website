@@ -41,8 +41,8 @@ export const images = {
     credit: 'Illustration created for this site',
   },
   orangerie: {
-    src: '/images/orangerie-poster.png',
-    alt: 'Vintage poster illustration of a glass orangerie in a flower garden beneath the Wasatch foothills at sunset',
+    src: '/images/orangerie-modern-poster.png',
+    alt: 'Vintage poster illustration of the Orangerie interior: a tall modern glass hall with green steel mullions, a central skylight, indoor olive trees, and a sunset view over the Salt Lake Valley',
     credit: 'Illustration created for this site',
   },
   inLaws: {
