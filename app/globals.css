@@ -1,0 +1,226 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-archivo), 'Archivo', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), 'Fraunces', ui-serif, Georgia, serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Campaign palette */
+  --color-wasatch: var(--wasatch);
+  --color-canyon: var(--canyon);
+  --color-sunbelt: var(--sunbelt);
+  --color-basin: var(--basin);
+  --color-alpine: var(--alpine);
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-spin-slow: spin 28s linear infinite;
+  --animate-sun: sun-pulse 9s ease-in-out infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes sun-pulse {
+    0%,
+    100% {
+      transform: rotate(0deg) scale(1);
+    }
+    50% {
+      transform: rotate(8deg) scale(1.03);
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+  /* WASATCH GREEN · CANYON ORANGE · SUNBELT YELLOW · BASIN CREAM · ALPINE BLUE */
+  --wasatch: #2b4527;
+  --canyon: #c9531c;
+  --sunbelt: #e8a82e;
+  --basin: #f2e4c6;
+  --alpine: #46738f;
+
+  --background: var(--basin);
+  --foreground: var(--wasatch);
+  --card: var(--basin);
+  --card-foreground: var(--wasatch);
+  --popover: var(--basin);
+  --popover-foreground: var(--wasatch);
+  --primary: var(--wasatch);
+  --primary-foreground: var(--basin);
+  --secondary: var(--sunbelt);
+  --secondary-foreground: var(--wasatch);
+  --muted: color-mix(in oklab, var(--basin) 85%, var(--wasatch));
+  --muted-foreground: color-mix(in oklab, var(--wasatch) 78%, var(--basin));
+  --accent: var(--canyon);
+  --accent-foreground: var(--basin);
+  --destructive: var(--canyon);
+  --border: color-mix(in oklab, var(--wasatch) 25%, transparent);
+  --input: color-mix(in oklab, var(--wasatch) 25%, transparent);
+  --ring: var(--canyon);
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  ::selection {
+    background: var(--sunbelt);
+    color: var(--wasatch);
+  }
+}
+
+@layer components {
+  /* Printed-paper grain over the whole page */
+  .paper-grain::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 60;
+    opacity: 0.16;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.1 0 0 0 0 0.06 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Faded film look for photography */
+  .film {
+    filter: sepia(0.28) saturate(1.15) contrast(1.06) brightness(0.98) hue-rotate(-6deg);
+  }
+
+  /* Faded Kodachrome print: warm wash, soft vignette, grain on top */
+  .vintage-print {
+    position: relative;
+    isolation: isolate;
+  }
+  .vintage-print::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at center, transparent 55%, color-mix(in oklab, var(--wasatch) 38%, transparent) 100%),
+      linear-gradient(color-mix(in oklab, var(--sunbelt) 14%, transparent), color-mix(in oklab, var(--canyon) 10%, transparent));
+    mix-blend-mode: multiply;
+  }
+  .vintage-print::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.35;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  }
+
+  /* Vintage display type: chunky, soft, slanted — 70s ski poster */
+  .display {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 900;
+    font-variation-settings:
+      'SOFT' 100,
+      'WONK' 1,
+      'opsz' 144;
+    letter-spacing: -0.035em;
+    line-height: 0.84;
+  }
+  .display-upright {
+    font-style: normal;
+  }
+  .editorial {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-variation-settings:
+      'SOFT' 50,
+      'opsz' 72;
+  }
+  .label {
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-stretch: 112%;
+  }
+
+  /* Scroll reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+      transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal[data-visible='true'] {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-img {
+    clip-path: inset(12% 0 0 0);
+    transition: clip-path 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .reveal-img[data-visible='true'] {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .reveal-img {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+  .animate-marquee,
+  .animate-spin-slow,
+  .animate-sun {
+    animation: none !important;
+  }
+}
