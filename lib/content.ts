@@ -46,7 +46,7 @@ export const images = {
     credit: 'Illustration created for this site',
   },
   inLaws: {
-    src: '/images/real/hyland-family-backyard.png',
+    src: '/images/real/hyland-family-2026.png',
     alt: 'The Hyland family, eight of them, smiling in a row in a Boston backyard in front of a wooden fence',
     credit: 'Family photo',
   },
