@@ -1,68 +1,73 @@
 import Image from 'next/image'
-import { images, story } from '@/lib/content'
+import { about, images, type SiteImage } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
-import { Sunburst } from '@/components/graphics'
+import { MountainRidge, Sunburst } from '@/components/graphics'
+
+const memories: { image: SiteImage; caption: string; tilt: string; position?: string }[] = [
+  { image: images.usSnowshoe, caption: 'Shoreline Trail, over the city', tilt: '-rotate-2', position: 'object-[center_75%]' },
+  { image: images.coffee, caption: 'Finals-week fuel', tilt: 'rotate-2' },
+  { image: images.kilby, caption: 'A Kilby Court kind of night', tilt: 'rotate-1' },
+  { image: images.usLogHaven, caption: 'Log Haven in a snowstorm', tilt: '-rotate-1' },
+  { image: images.usSkiing, caption: 'Ski days', tilt: 'rotate-2', position: 'object-[center_40%]' },
+  { image: images.usArchLaughing, caption: 'Delicate Arch, worth it', tilt: '-rotate-2', position: 'object-[80%_center]' },
+]
 
 export function Story() {
-  const [first, ...rest] = story.paragraphs
   return (
-    <section id="story" aria-labelledby="story-title" className="bg-background py-20 md:py-32">
+    <section id="about" aria-labelledby="about-title" className="bg-basin py-20 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
-        <Reveal className="flex flex-col gap-4">
-          <p className="label text-canyon">The Story · Field notes from a Utah girl</p>
-          <h2 id="story-title" className="display max-w-5xl text-[clamp(3rem,9vw,8rem)] text-balance">
-            {story.headline}
-          </h2>
+        <Reveal className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-4">
+            <p className="label text-canyon">{about.eyebrow}</p>
+            <h2 id="about-title" className="display max-w-5xl text-[clamp(3rem,8.5vw,7.5rem)] text-balance">
+              {about.headline}
+            </h2>
+          </div>
+          <div aria-hidden="true" className="hidden items-end gap-3 md:flex">
+            <MountainRidge className="h-10 w-28 text-primary" />
+            <Sunburst className="animate-sun size-14 text-canyon" />
+          </div>
         </Reveal>
 
-        <div className="mt-14 grid gap-12 md:mt-20 md:grid-cols-12 md:gap-10">
-          <div className="relative md:col-span-5">
-            <Reveal variant="image" className="relative aspect-[4/5] w-full overflow-hidden">
-              <Image
-                src={images.usSkiing.src || '/placeholder.svg'}
-                alt={images.usSkiing.alt}
-                fill
-                sizes="(min-width: 768px) 40vw, 100vw"
-                className="film object-cover object-[center_35%]"
-              />
-            </Reveal>
-            <Reveal delay={200} className="relative -mt-16 ml-auto w-3/5 border-8 border-background md:-mr-10">
-              <div className="relative aspect-[4/5]">
-                <Image
-                  src={images.usArch.src || '/placeholder.svg'}
-                  alt={images.usArch.alt}
-                  fill
-                  sizes="(min-width: 768px) 25vw, 60vw"
-                  className="film object-cover"
-                />
-              </div>
-            </Reveal>
-            <p className="label mt-3 text-muted-foreground">Cross-country skiing · Delicate Arch</p>
-          </div>
-
-          <div className="flex flex-col gap-10 md:col-span-6 md:col-start-7 md:pt-8">
-            <Reveal className="flex flex-col gap-5 text-lg leading-relaxed text-pretty">
-              <p className="editorial text-3xl leading-snug md:text-4xl">{first}</p>
-              {rest.map((p) => (
-                <p key={p}>{p}</p>
+        <div className="mt-14 grid gap-14 md:mt-20 md:grid-cols-12 md:gap-10">
+          <Reveal className="flex flex-col gap-6 md:col-span-5">
+            <p className="editorial text-2xl leading-snug text-pretty md:text-3xl">{about.intro}</p>
+            <p className="label text-canyon">I love this city</p>
+            <ul className="flex flex-col gap-4">
+              {about.loves.map((line) => (
+                <li key={line} className="border-l-4 border-sunbelt pl-4 text-lg leading-relaxed text-pretty">
+                  {line}
+                </li>
               ))}
-            </Reveal>
+            </ul>
+            {about.outro.map((p, i) => (
+              <p
+                key={p}
+                className={i === about.outro.length - 1 ? 'editorial text-2xl leading-snug text-canyon' : 'text-lg leading-relaxed'}
+              >
+                {p}
+              </p>
+            ))}
+          </Reveal>
 
-            <Reveal className="flex flex-col gap-3 bg-sunbelt p-6 text-secondary-foreground md:p-8">
-              <p className="label">Boston → Salt Lake City</p>
-              <p className="editorial text-2xl leading-snug">{story.boston}</p>
-            </Reveal>
-
-            <Reveal as="figure" className="relative flex flex-col gap-4 border-y-2 border-foreground py-8">
-              <Sunburst className="animate-sun absolute -top-10 -left-6 size-20 text-sunbelt" />
-              <blockquote className="display relative text-4xl text-canyon text-balance md:text-5xl">
-                {'“'}
-                {story.pullQuote}
-                {'”'}
-              </blockquote>
-              <figcaption className="editorial text-xl">{story.denver}</figcaption>
-            </Reveal>
-          </div>
+          <ul className="grid grid-cols-2 content-start gap-5 md:col-span-7 md:grid-cols-3 md:gap-4 md:pt-4" aria-label="Memories from Salt Lake City">
+            {memories.map((m, i) => (
+              <Reveal as="li" key={m.image.src} delay={(i % 3) * 100} className={m.tilt}>
+                <figure className="flex flex-col gap-2 bg-background p-2 pb-3 shadow-[0_14px_30px_-16px_color-mix(in_oklab,var(--wasatch)_55%,transparent)] ring-1 ring-primary/10">
+                  <div className="vintage-print relative aspect-[4/5] overflow-hidden">
+                    <Image
+                      src={m.image.src || '/placeholder.svg'}
+                      alt={m.image.alt}
+                      fill
+                      sizes="(min-width: 768px) 20vw, 50vw"
+                      className={`film object-cover ${m.position ?? ''}`}
+                    />
+                  </div>
+                  <figcaption className="editorial text-base leading-snug text-primary">{m.caption}</figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

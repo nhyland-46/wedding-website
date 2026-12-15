@@ -19,9 +19,9 @@ const archivo = Archivo({
 })
 
 export const metadata: Metadata = {
-  title: 'UTAH IS COOL. — Coming home to get married',
+  title: 'UTAH IS COOL. — A Wedding to Change Your Altitude',
   description:
-    'A Utah girl is coming home to get married at the Orangerie at Red Butte Garden in June 2028, and bringing ten Bostonians to see why Salt Lake City is the best place on earth.',
+    'From Boston to the Beehive State. A Salt Lake girl, a very Boston family, and one wedding weekend at the Orangerie at Red Butte Garden, June 2028.',
   keywords: [
     'Salt Lake City',
     'Utah',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'UTAH IS COOL.',
-    description: 'Coming home to get married. Red Butte Garden, Salt Lake City · June 2028.',
+    description: 'A wedding to change your altitude. From Boston to the Beehive State · June 2028.',
     images: ['/images/hero-wasatch-poster.jpg'],
     type: 'website',
   },
