@@ -6,7 +6,7 @@ import { MountainRidge, Sunburst } from '@/components/graphics'
 const memories: { image: SiteImage; caption: string; tilt: string; position?: string }[] = [
   { image: images.usSnowshoe, caption: 'Shoreline Trail, over the city', tilt: '-rotate-2', position: 'object-[center_75%]' },
   { image: images.coffee, caption: 'Finals-week fuel', tilt: 'rotate-2' },
-  { image: images.kilby, caption: 'A Kilby Court kind of night', tilt: 'rotate-1', position: 'object-[15%_center]' },
+  { image: images.kilby, caption: 'A Kilby Court kind of night', tilt: 'rotate-1', position: 'object-[45%_center]' },
   { image: images.usLogHaven, caption: 'Log Haven in a snowstorm', tilt: '-rotate-1' },
   { image: images.usSkiing, caption: 'Ski days', tilt: 'rotate-2', position: 'object-[center_40%]' },
   { image: images.usArchLaughing, caption: 'Delicate Arch, worth it', tilt: '-rotate-2', position: 'object-[80%_center]' },

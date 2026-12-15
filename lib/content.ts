@@ -51,14 +51,19 @@ export const images = {
     credit: 'Family photo',
   },
   kilby: {
-    src: '/images/kilby-show.png',
-    alt: 'A band playing an intimate outdoor show under string lights while a small crowd dances',
-    credit: 'Image created for this site',
+    src: '/images/real/kilby-doorway.png',
+    alt: 'The open door of Kilby Court at night, sticker-covered walls outside and a crowd with hands up under pink stage lights inside',
+    credit: 'Our photo',
   },
   kilbyCourtyard: {
-    src: '/images/summer-patio.jpg',
-    alt: 'Friends laughing over drinks on a sunny patio with string lights and mountains in the distance',
-    credit: 'Image created for this site',
+    src: '/images/real/kilby-snow-sign.png',
+    alt: 'The Welcome to Kilby Court sign on a snow-covered shed at night, next to the heart-marked load-in door',
+    credit: 'Our photo',
+  },
+  concert: {
+    src: '/images/real/concert-disco.png',
+    alt: 'A giant disco ball throwing white beams over a band on a blue-lit stage at an outdoor concert',
+    credit: 'Our photo',
   },
   usLogHaven: {
     src: '/images/us/log-haven.webp',
@@ -111,9 +116,9 @@ export const images = {
     credit: 'Scott Catron / Wikimedia Commons, CC BY-SA 2.0',
   },
   coffee: {
-    src: '/images/coffee-pour.jpg',
-    alt: 'A barista making a pour-over coffee on a wooden counter in a sunny cafe',
-    credit: 'Image created for this site',
+    src: '/images/real/coffee-toast.webp',
+    alt: 'A latte with leaf art beside heirloom tomato toast and greens on a sunlit cafe table',
+    credit: 'Our photo',
   },
 } satisfies Record<string, SiteImage>
 

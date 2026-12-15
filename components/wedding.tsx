@@ -50,6 +50,18 @@ export function Wedding() {
                 {p}
               </p>
             ))}
+            <figure className="mt-4 flex w-full max-w-xs -rotate-2 flex-col gap-2 bg-basin p-2 pb-3 shadow-[10px_10px_0_var(--canyon)]">
+              <div className="vintage-print relative aspect-[4/5] overflow-hidden">
+                <Image
+                  src={images.concert.src || '/placeholder.svg'}
+                  alt={images.concert.alt}
+                  fill
+                  sizes="(min-width: 768px) 320px, 80vw"
+                  className="object-cover object-[center_35%]"
+                />
+              </div>
+              <figcaption className="editorial text-base leading-snug text-primary">Summer show nights</figcaption>
+            </figure>
           </Reveal>
 
           <Reveal delay={150} className="flex flex-col gap-8 md:col-span-5 md:col-start-8">
