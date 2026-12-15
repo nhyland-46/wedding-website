@@ -3,20 +3,6 @@ import { delegation, images } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
 import { Star, TravelStamp } from '@/components/graphics'
 
-function HandArrow({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 140 90" aria-hidden="true" className={className} fill="none">
-      <path
-        d="M132 10 C 110 4, 70 10, 52 34 C 40 50, 40 66, 14 78"
-        stroke="currentColor"
-        strokeWidth="4"
-        strokeLinecap="round"
-      />
-      <path d="M30 64 L 12 79 L 34 84" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  )
-}
-
 export function Delegation() {
   return (
     <section id="delegation" aria-labelledby="delegation-title" className="bg-background py-20 md:py-32">
@@ -38,7 +24,7 @@ export function Delegation() {
                     alt={images.inLaws.alt}
                     fill
                     sizes="(min-width: 768px) 40vw, 100vw"
-                    className="film object-contain"
+                    className="film object-cover"
                   />
                 </div>
                 <figcaption className="label flex items-center justify-between text-primary">
@@ -58,11 +44,6 @@ export function Delegation() {
             >
               <Star className="size-5 text-sunbelt" />
             </TravelStamp>
-
-            <div className="relative mt-4 flex items-start justify-end gap-2 pr-2 md:absolute md:-right-40 md:bottom-16 md:mt-0 md:flex-col md:items-start md:pr-0">
-              <HandArrow className="h-14 w-24 -scale-y-100 rotate-12 text-canyon md:h-20 md:w-32 md:scale-y-100 md:rotate-0" />
-              <p className="editorial -rotate-6 text-3xl text-canyon md:text-4xl">{delegation.caption}</p>
-            </div>
           </div>
 
           <div className="flex flex-col gap-8 md:col-span-6 md:col-start-7">
