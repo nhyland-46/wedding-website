@@ -23,7 +23,7 @@ export function Invitation() {
             <div className="relative bg-basin p-7 text-foreground shadow-[10px_10px_0_var(--sunbelt)] md:-rotate-1 md:p-12">
               <TravelStamp
                 text="Utah Love Club · Members only · "
-                className="absolute -top-10 -right-4 size-24 rounded-full bg-canyon text-accent-foreground md:-top-12 md:-right-8 md:size-28"
+                className="absolute -top-10 -right-2 size-24 rounded-full bg-canyon text-accent-foreground md:-top-12 md:-right-8 md:size-28"
               >
                 <Pine className="h-8 w-5 text-sunbelt" />
               </TravelStamp>
