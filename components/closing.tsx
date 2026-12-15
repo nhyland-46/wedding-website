@@ -15,16 +15,16 @@ export function Closing() {
           sizes="100vw"
           className="object-cover object-bottom"
         />
-        <div className="relative mx-auto flex max-w-7xl flex-col gap-5 px-5 pt-16 text-foreground md:px-8 md:pt-20">
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-primary/95 via-primary/75 to-primary/20" />
+        <div className="relative mx-auto flex max-w-7xl flex-col gap-5 px-5 pt-16 text-primary-foreground md:px-8 md:pt-20">
           <Reveal className="flex flex-col gap-4">
-            <p className="label">{site.dateline}</p>
+            <p className="label text-sunbelt">{site.dateline}</p>
             <h2 id="closing-title" className="display max-w-5xl text-[clamp(3rem,9vw,8rem)] leading-[0.9] text-balance">
               {site.headline}
             </h2>
           </Reveal>
-          <Reveal delay={150} className="flex flex-col gap-2 md:flex-row md:items-baseline md:gap-6">
+          <Reveal delay={150}>
             <p className="label text-base md:text-lg">{site.secondary}</p>
-            <p className="editorial text-xl md:text-2xl">{site.supportingPhrase}</p>
           </Reveal>
           <Reveal delay={250}>
             <p className="editorial max-w-2xl text-2xl leading-snug text-pretty md:text-4xl">{closing.line}</p>

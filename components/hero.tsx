@@ -26,7 +26,7 @@ export function Hero() {
 
         <div className="flex max-w-3xl flex-col gap-2 pt-6 pb-10 md:pl-2 md:pb-24">
           <p className="label text-base md:text-xl">{site.secondary}</p>
-          <p className="editorial text-xl text-basin/85 md:text-2xl">{site.supportingPhrase}</p>
+
         </div>
       </div>
 

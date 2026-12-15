@@ -9,7 +9,6 @@ export const site = {
   name: 'UTAH IS COOL.',
   headline: 'A WEDDING TO CHANGE YOUR ALTITUDE.',
   secondary: 'FROM BOSTON TO THE BEEHIVE STATE.',
-  supportingPhrase: 'From Massachusetts to Massive Mountains.',
   dateline: 'June 2028 · Salt Lake City, Utah',
   location: 'JUNE 2028 · SALT LAKE CITY, UTAH',
   supporting:
@@ -42,19 +41,9 @@ export const images = {
     credit: 'Illustration created for this site',
   },
   orangerie: {
-    src: '/images/real/red-butte-path.png',
-    alt: 'A winding path through flower beds at Red Butte Garden with Red Butte peak rising against a blue sky',
-    credit: 'Red Butte Garden',
-  },
-  orangerieInterior: {
-    src: '/images/real/orangerie-interior.png',
-    alt: 'Inside the Orangerie: tall glass walls, potted trees, and round tables set with white linens and wooden chairs',
-    credit: 'Red Butte Garden',
-  },
-  redButteSunset: {
-    src: '/images/real/red-butte-sunset.png',
-    alt: 'Red Butte Garden at sunset, the peak glowing pink above a waterfall, lilies, and tall grasses',
-    credit: 'Red Butte Garden',
+    src: '/images/orangerie-poster.png',
+    alt: 'Vintage poster illustration of a glass orangerie in a flower garden beneath the Wasatch foothills at sunset',
+    credit: 'Illustration created for this site',
   },
   inLaws: {
     src: '/images/real/hyland-family.png',
@@ -62,14 +51,14 @@ export const images = {
     credit: 'Family photo',
   },
   kilby: {
-    src: '/images/real/kilby-entrance.png',
-    alt: 'The entrance to Kilby Court, a corrugated metal shed with a Welcome to Kilby Court sign and a sticker-covered door',
-    credit: 'Kilby Court',
+    src: '/images/kilby-show.png',
+    alt: 'A band playing an intimate outdoor show under string lights while a small crowd dances',
+    credit: 'Image created for this site',
   },
   kilbyCourtyard: {
-    src: '/images/real/kilby-courtyard.png',
-    alt: 'The Kilby Court courtyard with a sticker-covered red bench, a fire pit, and the bright blue merch shed under the trees',
-    credit: 'Kilby Court',
+    src: '/images/summer-patio.jpg',
+    alt: 'Friends laughing over drinks on a sunny patio with string lights and mountains in the distance',
+    credit: 'Image created for this site',
   },
   usLogHaven: {
     src: '/images/us/log-haven.webp',
@@ -122,9 +111,9 @@ export const images = {
     credit: 'Scott Catron / Wikimedia Commons, CC BY-SA 2.0',
   },
   coffee: {
-    src: '/images/real/slc-latte.png',
-    alt: 'A latte with fern-shaped foam art in a white cup and saucer at a Salt Lake coffee shop',
-    credit: 'Salt Lake coffee',
+    src: '/images/coffee-pour.jpg',
+    alt: 'A barista making a pour-over coffee on a wooden counter in a sunny cafe',
+    credit: 'Image created for this site',
   },
 } satisfies Record<string, SiteImage>
 
