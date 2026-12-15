@@ -12,15 +12,14 @@ export function Hero() {
     >
       <div className="relative z-10 mx-auto flex max-w-7xl flex-col gap-6 px-5 pt-28 md:px-8 md:pt-36">
         <p className="label max-w-56 text-sm leading-relaxed md:text-base">
-          A love letter
+          Coming home
           <br />
-          to the place
+          to get
           <br />
           <span className="relative inline-block">
-            I&apos;m
+            married.
             <span aria-hidden="true" className="absolute -bottom-1 left-0 h-1 w-full -rotate-3 rounded-full bg-sunbelt" />
-          </span>{' '}
-          from.
+          </span>
         </p>
 
         <h1

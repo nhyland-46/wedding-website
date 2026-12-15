@@ -117,7 +117,7 @@ export function SiteNav() {
                 className="display flex items-baseline justify-between py-5 text-5xl"
               >
                 {item.label}
-                <span className="label text-sunbelt">{['SLC', 'UT', 'WASATCH', 'SAY HI'][i]}</span>
+                <span className="label text-sunbelt">{['SLC', 'JUNE 2028', 'BOS → SLC', 'SAY HI'][i]}</span>
               </a>
             </li>
           ))}

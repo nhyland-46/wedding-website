@@ -7,15 +7,15 @@ export const CONTACT_EMAIL = 'hello@utahiscool.com'
 
 export const site = {
   name: 'UTAH IS COOL.',
-  tagline: 'A LOVE LETTER TO THE PLACE I’M FROM.',
-  location: 'SALT LAKE CITY, UTAH · JUNE 2028',
-  supporting: 'An appreciation project for a place that deserves a little more credit.',
+  tagline: 'COMING HOME TO GET MARRIED.',
+  location: 'THE ORANGERIE AT RED BUTTE GARDEN · JUNE 2028',
+  supporting: 'A Utah girl, a Boston family, and one very big hometown weekend.',
 }
 
 export const navItems = [
   { label: 'The Story', href: '#story' },
-  { label: 'The Destination', href: '#destination' },
-  { label: 'The Culture', href: '#culture' },
+  { label: 'The Wedding', href: '#wedding' },
+  { label: 'The Weekend', href: '#weekend' },
   { label: 'Collaborate', href: '#collaborate' },
 ]
 
@@ -36,30 +36,40 @@ export const images = {
     alt: 'Illustrated sunset in orange and gold bands over layered mountains and the glowing lights of a valley city',
     credit: 'Illustration created for this site',
   },
+  orangerie: {
+    src: '/images/orangerie-poster.png',
+    alt: 'Vintage poster illustration of a glass garden orangerie glowing at golden hour, surrounded by flower beds with the Wasatch foothills behind',
+    credit: 'Illustration created for this site',
+  },
+  usLogHaven: {
+    src: '/images/us/log-haven.webp',
+    alt: 'The two of us smiling in fresh snow under the pines outside Log Haven at night',
+    credit: 'Our photo',
+  },
+  usSnowshoe: {
+    src: '/images/us/shoreline-snowshoe.webp',
+    alt: 'The two of us in snowshoes on the Bonneville Shoreline Trail with snowy Salt Lake City spread out below',
+    credit: 'Our photo',
+  },
+  usSkiing: {
+    src: '/images/us/xc-ski.webp',
+    alt: 'The two of us cheering with our poles in the air on a groomed cross-country ski trail under a blue sky',
+    credit: 'Our photo',
+  },
+  usArch: {
+    src: '/images/us/delicate-arch.webp',
+    alt: 'The two of us standing on red slickrock in front of Delicate Arch',
+    credit: 'Our photo',
+  },
+  usArchLaughing: {
+    src: '/images/us/delicate-arch-laughing.webp',
+    alt: 'The two of us laughing with Delicate Arch and the canyon behind us',
+    credit: 'Our photo',
+  },
   skyline: {
     src: '/images/slc-skyline.jpg',
     alt: 'Downtown Salt Lake City skyline in front of the snow-covered Wasatch Range',
     credit: 'Invictus323 / Wikimedia Commons, CC BY 4.0',
-  },
-  ensignPeak: {
-    src: '/images/slc-ensign-peak.jpg',
-    alt: 'Salt Lake City and the Utah State Capitol seen from Ensign Peak on a summer evening',
-    credit: 'Iansmh98 / Wikimedia Commons, CC BY-SA 4.0',
-  },
-  downtown: {
-    src: '/images/slc-downtown.jpg',
-    alt: 'Downtown Salt Lake City in August',
-    credit: 'Garrett from Salt Lake City / Wikimedia Commons, CC BY 2.0',
-  },
-  littleCottonwood: {
-    src: '/images/little-cottonwood.jpg',
-    alt: 'The granite walls of Little Cottonwood Canyon under a blue sky',
-    credit: 'GyozaDumpling / Wikimedia Commons, CC BY-SA 4.0',
-  },
-  snowbirdSkiing: {
-    src: '/images/snowbird-skiing.jpg',
-    alt: 'Skiers on the slopes at Snowbird',
-    credit: 'Kasiarunachalam / Wikimedia Commons, CC BY-SA 3.0',
   },
   snowbirdTram: {
     src: '/images/snowbird-tram.jpg',
@@ -76,16 +86,6 @@ export const images = {
     alt: 'Summer wildflowers blooming in Albion Basin at the top of Little Cottonwood Canyon',
     credit: 'U.S. Forest Service, Intermountain Region / Wikimedia Commons, public domain',
   },
-  delicateArch: {
-    src: '/images/delicate-arch.jpg',
-    alt: 'Delicate Arch glowing red at sunset in Arches National Park',
-    credit: 'Ymaup / Wikimedia Commons, CC BY-SA 3.0',
-  },
-  mesaArch: {
-    src: '/images/mesa-arch.jpg',
-    alt: 'Sunrise lighting the underside of Mesa Arch in Canyonlands National Park',
-    credit: 'Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0',
-  },
   deltaCenter: {
     src: '/images/delta-center.jpg',
     alt: 'The Delta Center arena in downtown Salt Lake City',
@@ -101,16 +101,6 @@ export const images = {
     alt: 'A barista making pour-over coffee in a neighborhood cafe',
     credit: 'Temporary image, replace with your own',
   },
-  hikers: {
-    src: '/images/hikers-trail.jpg',
-    alt: 'Two friends hiking a trail through an alpine wildflower meadow',
-    credit: 'Temporary image, replace with your own',
-  },
-  chairlift: {
-    src: '/images/chairlift-vintage.jpg',
-    alt: 'Two skiers in matching orange jackets riding a chairlift above snowy Wasatch peaks',
-    credit: 'Temporary image, replace with your own',
-  },
   patio: {
     src: '/images/summer-patio.jpg',
     alt: 'Friends sharing beers on a brewery patio on a summer evening',
@@ -119,92 +109,86 @@ export const images = {
 } satisfies Record<string, SiteImage>
 
 export const story = {
-  headline: 'SOME PLACES JUST STAY WITH YOU.',
+  headline: 'I MOVED AWAY. I NEVER STOPPED BEING FROM HERE.',
   paragraphs: [
-    'I was born and raised in Salt Lake City, Utah.',
-    'I spent years living on the East Coast and eventually made my way to San Francisco, but no matter where I’ve gone, I’ve never stopped being a Utah girl.',
-    'I’m unapologetically proud of where I’m from. The mountains, the people, the outdoor culture, the skiing, the coffee shops, the neighborhoods, and all the little things that make Salt Lake City feel like home.',
-    'In June 2028, I’m bringing the people I love back to the place where my story started.',
+    'I grew up in Salt Lake City.',
+    'I’ve lived on the East Coast and now in San Francisco, but I have never once stopped being a Utah girl. I still brag about the snow. I still defend the coffee. I still say “oh my heck” when nobody’s listening.',
+    'Now I’m coming home to get married, at a place I’ve dreamed about since I was a little kid.',
   ],
-  orangerie:
-    'I’m getting married at the Orangerie at Red Butte Garden, a place I’ve dreamed of getting married at since I was little.',
   boston:
-    'My fiancé’s family is from Boston, and I’ve made it my personal mission to show them why Utah is one of the most beautiful, interesting, and underrated places in the country.',
-  signoff: 'Consider this my love letter to the place I’m from.',
+    'My fiancé’s family is from Boston. Most of them have never been to Utah. They’re about to get the best weekend of their lives, whether they’re ready or not.',
   pullQuote: 'Some people have never given Utah a chance. I’m here to change that.',
+  denver: 'And no, it is not “basically Denver.”',
+}
+
+export const wedding = {
+  headline: 'THE ORANGERIE AT RED BUTTE GARDEN.',
+  date: 'June 2028 · Salt Lake City',
+  intro:
+    'When I was little, Red Butte Garden was where summer happened. Concerts on the lawn, picnics in the grass, the foothills turning gold behind the stage.',
+  paragraphs: [
+    'Somewhere in there, I decided the Orangerie was where I’d get married. Glass walls, flowers everywhere, the mountains right outside. I never really changed my mind.',
+    'Now it’s actually happening. The people I love most will be standing in the place I pictured all those years ago, in the city that made me who I am.',
+  ],
+  quote: 'I’ve been planning this since I was eight. I just didn’t know who I was marrying yet.',
+}
+
+export type WeekendStop = {
+  title: string
+  note: string
+  image: SiteImage
+}
+
+export const weekend = {
+  headline: 'THE WEEKEND PLAN.',
+  intro:
+    'Ten Bostonians. One wedding. As many of my favorite things as we can fit into a few days. Here’s the plan so far.',
+  stops: [
+    { title: 'Morning hikes', note: 'Lake Blanche, if the legs hold up', image: images.lakeBlanche },
+    { title: 'Coffee runs', note: 'My standing order, and theirs', image: images.coffee },
+    { title: 'Brewery patios', note: 'Yes, Utah has great beer', image: images.patio },
+    { title: 'Snowbird', note: 'Tram to Hidden Peak, lunch with a view', image: images.snowbirdTram },
+    { title: 'Utah sports', note: 'A ballgame at sunset', image: images.ballpark },
+    { title: 'Exploring SLC', note: 'My old neighborhoods, the long way', image: images.skyline },
+  ] satisfies WeekendStop[],
+  blimp: {
+    label: 'Field report · Admit one',
+    body: 'Before they were the Mammoth, I took my fiancé to a Utah Hockey Club game. A blimp floated over the crowd and started dropping money. I have never seen a Bostonian so excited.',
+    score: 'Utah: 1. Boston: 0.',
+  },
 }
 
 export const marqueeWords = [
-  'Ski the Wasatch',
-  'Alpine Lakes',
-  'Third-Wave Coffee',
-  'Red Rock Country',
-  'Go Jazz',
-  'Mammoth Hockey',
-  'Bees Baseball',
-  'Go Utes',
-  'Canyon Mornings',
-  'Patio Season',
+  'Married in Utah',
+  'Red Butte Garden',
+  'June 2028',
+  'Boston Meets the Wasatch',
+  'Coffee Runs',
+  'Brewery Patios',
+  'Snowbird',
+  'Go Mammoth',
   'Better Than Denver',
 ]
 
-export const culture = {
-  headline: 'IT’S MORE THAN THE MOUNTAINS.',
-  coffee: {
-    title: 'Coffee Culture',
-    quote: 'Good coffee. Great mountains. Even better mornings.',
-    body: 'Salt Lake takes its coffee seriously. Small-batch roasters, neighborhood cafes in old brick storefronts, and a pour-over you drink on the way up the canyon.',
-  },
-  mountain: {
-    title: 'Mountain Culture',
-    quote: 'Some of us grew up with the mountains in our backyard.',
-    body: 'Dawn patrol before work. Sunset laps after. Here, the trailhead is closer than the grocery store, and everyone has an opinion about wax.',
-  },
-  sports: {
-    title: 'Utah Sports',
-    quote: 'Yes, we have professional sports. And yes, they’re fun.',
-    teams: [
-      { name: 'Utah Mammoth', sport: 'Hockey' },
-      { name: 'Utah Jazz', sport: 'Basketball' },
-      { name: 'Salt Lake Bees', sport: 'Baseball' },
-      { name: 'Utah Utes', sport: 'University athletics' },
-    ],
-    anecdote:
-      'Before they were the Mammoth, I took my fiancé to a Utah Hockey Club game. A blimp floated over the crowd and started dropping money. I have never seen a Bostonian so excited. Utah: 1. Boston: 0.',
-  },
-  legends: {
-    title: 'Local Legends',
-    quote: 'The businesses that make this place what it is.',
-    kinds: ['Roasters', 'Gear makers', 'Bakers', 'Brewers', 'Ski builders', 'Shop owners', 'Makers'],
-    body: 'Utah punches way above its weight when it comes to homegrown brands. Some started in a garage at the mouth of a canyon and went national. Others are the corner spot everyone in the neighborhood knows by name.',
-  },
-  summer: {
-    title: 'Summer in Utah',
-    quote: 'Long days. Mountain air. Nowhere else we’d rather be.',
-    body: 'Hike in the morning, patio in the afternoon, ballgame at night. The sun doesn’t set until nine, and nobody is in a hurry to go inside.',
-  },
-}
-
 export const invitation = {
-  headline: 'MADE IN UTAH. PROUDLY SHARED.',
+  headline: 'WANT TO COME TO THE WEDDING?',
   paragraphs: [
-    'Utah is home to some pretty incredible businesses, brands, and people.',
-    'As I bring friends and family from across the country back to Salt Lake City, I’d love to introduce them to some of the local brands that make this place so special.',
-    'I’m looking for a few Utah-based businesses who would like to be part of the celebration.',
-    'Whether it’s a product, a gift, an experience, or simply a shared appreciation for this state, I’d love to explore ways to collaborate.',
+    'Okay, not exactly. But kind of.',
+    'There are a handful of Utah brands I’ve loved for as long as I can remember: the things I pack in every suitcase, the gear I won’t replace, the places I take everyone who visits.',
+    'I’d love for some of them to be part of our celebration.',
+    'We’re starting with gifts for our 10-person wedding party, a very Utah thank-you for the people standing next to us. We’d also love to hear about products or experiences for our guests over the weekend.',
   ],
   closer:
-    'Because the best way to show someone how cool Utah is? Let the people who make it special help tell the story.',
+    'If you make something that feels like home to me, there’s a good chance I’ve already bragged about you to someone from Boston.',
   ways: [
-    { title: 'Product contributions', body: 'Something made here that our guests can take home.' },
-    { title: 'Wedding party gifts', body: 'Ten people, one very Utah thank-you.' },
-    { title: 'Local experiences', body: 'A tour, a pass, a class, a morning on the mountain.' },
-    { title: 'Merchandise', body: 'Hats, mugs, stickers, the good stuff.' },
-    { title: 'Something else entirely', body: 'Got a creative idea? I would love to hear it.' },
+    { title: 'Wedding party gifts', body: 'Ten people, one very Utah thank-you. This is where we’re starting.', featured: true },
+    { title: 'Guest welcome bags', body: 'Something made here that our guests can take home.' },
+    { title: 'Weekend experiences', body: 'A tour, a tasting, a class, a morning on the mountain.' },
+    { title: 'Your idea', body: 'Got something creative in mind? I would love to hear it.' },
   ],
-  emailSubject: 'UTAH IS COOL. — Let’s celebrate together',
+  emailSubject: 'UTAH IS COOL. — We’d love to be part of it',
   emailBody:
-    'Hi!\n\nWe saw UTAH IS COOL. and would love to be part of the celebration.\n\nBusiness name:\nWhat we’re thinking:\n\n',
+    'Hi!\n\nWe saw UTAH IS COOL. and would love to be part of your wedding weekend.\n\nBusiness name:\nWhat we’re thinking:\n\n',
 }
 
 export function mailtoHref() {

@@ -2,9 +2,9 @@ import { SiteNav } from '@/components/site-nav'
 import { Hero } from '@/components/hero'
 import { Postcards } from '@/components/postcards'
 import { Story } from '@/components/story'
+import { Wedding } from '@/components/wedding'
 import { Marquee } from '@/components/marquee'
-import { Destination } from '@/components/destination'
-import { Culture } from '@/components/culture'
+import { Weekend } from '@/components/weekend'
 import { Invitation } from '@/components/invitation'
 import { Closing } from '@/components/closing'
 
@@ -22,9 +22,9 @@ export default function Page() {
         <Hero />
         <Postcards />
         <Story />
+        <Wedding />
         <Marquee />
-        <Destination />
-        <Culture />
+        <Weekend />
         <Invitation />
       </main>
       <Closing />

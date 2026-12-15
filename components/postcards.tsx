@@ -3,10 +3,20 @@ import { images, type SiteImage } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
 import { MountainRidge, Pine, Sunburst } from '@/components/graphics'
 
-const cards: { image: SiteImage; caption: string; tilt: string }[] = [
-  { image: images.chairlift, caption: 'Snowbird · 40 min from downtown', tilt: 'md:-rotate-2' },
-  { image: images.skyline, caption: 'Salt Lake City · Every single day', tilt: 'md:rotate-1 md:-translate-y-6' },
-  { image: images.delicateArch, caption: 'Arches · A long weekend away', tilt: 'md:rotate-2' },
+const cards: { image: SiteImage; caption: string; tilt: string; position?: string }[] = [
+  { image: images.usLogHaven, caption: 'Log Haven · Dinner in a snowstorm', tilt: 'md:-rotate-2' },
+  {
+    image: images.usSnowshoe,
+    caption: 'Shoreline Trail · Snowshoes over the city',
+    tilt: 'md:rotate-1 md:-translate-y-6',
+    position: 'object-[center_75%]',
+  },
+  {
+    image: images.usArchLaughing,
+    caption: 'Delicate Arch · Worth every step',
+    tilt: 'md:rotate-2',
+    position: 'object-[80%_center]',
+  },
 ]
 
 export function Postcards() {
@@ -37,7 +47,7 @@ export function Postcards() {
                     alt={card.image.alt}
                     fill
                     sizes="(min-width: 640px) 33vw, 100vw"
-                    className="film object-cover"
+                    className={`film object-cover ${card.position ?? ''}`}
                   />
                 </div>
                 <figcaption className="label text-primary">{card.caption}</figcaption>

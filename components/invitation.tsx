@@ -12,7 +12,7 @@ export function Invitation() {
     >
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal className="flex flex-col gap-4">
-          <p className="label text-sunbelt">The Invitation · Calling all Utah businesses</p>
+          <p className="label text-sunbelt">The Invitation · To the Utah brands I love</p>
           <h2 id="collaborate-title" className="display max-w-5xl text-[clamp(3rem,9vw,8rem)] text-balance">
             {invitation.headline}
           </h2>
@@ -34,7 +34,7 @@ export function Invitation() {
                 ))}
                 <p className="editorial text-2xl leading-snug text-canyon">{invitation.closer}</p>
               </div>
-              <p className="editorial mt-8 text-xl">— a Utah girl, currently in San Francisco</p>
+              <p className="editorial mt-8 text-xl">— a Utah girl, coming home to get married</p>
             </div>
           </Reveal>
 
@@ -42,9 +42,19 @@ export function Invitation() {
             <h3 className="label text-sunbelt">Ways to be part of it</h3>
             <ul className="border-t border-primary-foreground/30">
               {invitation.ways.map((way) => (
-                <li key={way.title} className="flex gap-4 border-b border-primary-foreground/30 py-5">
+                <li
+                  key={way.title}
+                  className={
+                    'featured' in way && way.featured
+                      ? 'flex gap-4 border-b border-primary-foreground/30 bg-primary-foreground/10 px-4 py-5'
+                      : 'flex gap-4 border-b border-primary-foreground/30 py-5'
+                  }
+                >
                   <Pine className="mt-1 h-7 w-4 shrink-0 text-sunbelt" />
                   <div className="flex flex-col gap-1">
+                    {'featured' in way && way.featured ? (
+                      <p className="label text-sunbelt">Starting here</p>
+                    ) : null}
                     <p className="display text-2xl md:text-3xl">{way.title}</p>
                     <p className="leading-relaxed text-primary-foreground/80">{way.body}</p>
                   </div>
