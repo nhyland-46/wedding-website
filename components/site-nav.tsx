@@ -122,7 +122,7 @@ export function SiteNav() {
             </li>
           ))}
         </ul>
-        <p className="label absolute inset-x-6 bottom-10 text-sunbelt">{site.location}</p>
+        <p className="label absolute inset-x-6 bottom-10 text-sunbelt">{site.dateline}</p>
       </div>
     </header>
   )

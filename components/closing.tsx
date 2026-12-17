@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { ArrowUp } from 'lucide-react'
-import { closing, images, navItems, site } from '@/lib/content'
+import { closing, couple, images, navItems, site } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
 
 export function Closing() {
@@ -26,6 +26,9 @@ export function Closing() {
           <Reveal delay={150}>
             <p className="editorial max-w-xl text-2xl leading-snug text-pretty md:text-3xl">{closing.line}</p>
           </Reveal>
+          <Reveal delay={250}>
+            <p className="display text-3xl md:text-4xl">Love, {couple.names}</p>
+          </Reveal>
         </div>
       </section>
 
@@ -34,7 +37,7 @@ export function Closing() {
           <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
             <div className="flex flex-col gap-2">
               <p className="display text-4xl">{site.name}</p>
-              <p className="label text-sunbelt">{site.location}</p>
+              <p className="label text-sunbelt">{site.dateline}</p>
             </div>
             <nav aria-label="Footer">
               <ul className="flex flex-wrap gap-x-8 gap-y-3">

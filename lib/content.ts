@@ -12,13 +12,21 @@ export const elevation = {
   hiddenPeak: { label: 'Hidden Peak, Snowbird', feet: '11,000 ft', short: '11,000 ft' },
 }
 
+export const couple = { bride: 'Ella', groom: 'Nick', names: 'Ella & Nick' }
+
+/**
+ * TODO(Ella & Nick): once the date is set, change `date` to e.g. 'June 17, 2028'
+ * and set `isExact` to true. Every date on the site reads from here, and the
+ * "exact date coming soon" note in the wedding section disappears.
+ */
+export const weddingDate = { date: 'June 2028', isExact: false }
+
 export const site = {
   name: 'UTAH IS COOL.',
   headline: 'A WEDDING TO CHANGE YOUR ALTITUDE.',
   secondary: 'FROM BOSTON TO THE BEEHIVE STATE.',
-  // TODO(Nick): swap in the exact date once it's set, e.g. 'June 17, 2028'.
-  dateline: 'June 2028 · Salt Lake City, Utah',
-  location: 'JUNE 2028 · SALT LAKE CITY, UTAH',
+  dateline: `${couple.names} · ${weddingDate.date} · Salt Lake City, Utah`,
+  location: `${weddingDate.date} · Salt Lake City, Utah`,
   supporting:
     'A Salt Lake girl, a very Boston family, and one wedding weekend to show them what they’ve been missing.',
 }
@@ -26,7 +34,7 @@ export const site = {
 export const navItems = [
   { label: 'The in-laws', href: '#delegation', tag: 'BOS' },
   { label: 'About me', href: '#about', tag: 'SLC' },
-  { label: 'The wedding', href: '#wedding', tag: 'June 2028' },
+  { label: 'The wedding', href: '#wedding', tag: weddingDate.date },
   { label: 'The case', href: '#case', tag: 'Five reasons' },
   { label: 'Love Club', href: '#love-club', tag: 'Say hi' },
 ]
@@ -204,7 +212,8 @@ export const about = {
 }
 
 export const wedding = {
-  eyebrow: 'The wedding · June 2028 · up in the foothills',
+  eyebrow: `The wedding · ${weddingDate.date} · up in the foothills`,
+  dateNote: 'Exact date coming soon. Hold the month.',
   headline: 'The Orangerie at Red Butte Garden.',
   venue: 'The Orangerie at Red Butte Garden',
   intro: 'We’re getting married in the foothills above the University of Utah, at the Orangerie at Red Butte Garden.',
@@ -241,7 +250,7 @@ export const caseForUtah = {
     },
     {
       title: 'The Coffee',
-      // TODO(Nick): name the actual spots. Naming two or three makes this card land.
+      // TODO(Ella): name the actual spots once picked. Naming two or three makes this card land.
       body: 'Yes, we have coffee. It got me through every finals week I ever had, and I have a short list of places I’m making everyone try.',
       image: images.coffee,
     },

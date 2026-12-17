@@ -1,5 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
-import { CONTACT_EMAIL, loveClub, mailtoHref } from '@/lib/content'
+import { CONTACT_EMAIL, couple, loveClub, mailtoHref } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
 import { Pine } from '@/components/graphics'
 
@@ -28,7 +28,7 @@ export function Invitation() {
                 ))}
                 <p className="editorial text-2xl leading-snug text-canyon">{loveClub.closer}</p>
               </div>
-              <p className="editorial mt-8 text-xl">— a Salt Lake girl, coming home to get married</p>
+              <p className="editorial mt-8 text-xl">— {couple.bride}, a Salt Lake girl coming home to marry {couple.groom}</p>
             </div>
           </Reveal>
 

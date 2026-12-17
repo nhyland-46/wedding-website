@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { images, wedding } from '@/lib/content'
+import { images, wedding, weddingDate } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
 import { MountainRidge } from '@/components/graphics'
 
@@ -14,6 +14,9 @@ export function Wedding() {
             <h2 id="wedding-title" className="display max-w-4xl text-[clamp(2.75rem,7vw,6rem)] text-balance">
               {wedding.headline}
             </h2>
+            {!weddingDate.isExact && (
+              <p className="label w-fit border border-sunbelt/70 px-3 py-1.5 text-sunbelt">{wedding.dateNote}</p>
+            )}
           </div>
         </Reveal>
 
