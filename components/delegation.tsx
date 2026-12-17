@@ -8,8 +8,8 @@ export function Delegation() {
     <section id="delegation" aria-labelledby="delegation-title" className="bg-background py-20 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal className="flex flex-col gap-4">
-          <p className="label text-canyon">{delegation.eyebrow} · Boston, Massachusetts</p>
-          <h2 id="delegation-title" className="display max-w-5xl text-[clamp(3rem,9vw,8rem)] text-balance">
+          <p className="label text-canyon">{delegation.eyebrow}</p>
+          <h2 id="delegation-title" className="display max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-balance">
             {delegation.headline}
           </h2>
         </Reveal>
@@ -18,7 +18,7 @@ export function Delegation() {
           <div className="relative md:col-span-5">
             <Reveal variant="image" className="relative md:-rotate-2">
               <figure className="flex flex-col gap-3 bg-basin p-3 pb-5 shadow-[0_22px_44px_-20px_color-mix(in_oklab,var(--wasatch)_60%,transparent)] ring-1 ring-primary/10">
-                <div className="vintage-print relative aspect-[986/1208] overflow-hidden">
+                <div className="relative aspect-[986/1208] overflow-hidden">
                   <Image
                     src={images.inLaws.src || '/placeholder.svg'}
                     alt={images.inLaws.alt}
@@ -40,6 +40,7 @@ export function Delegation() {
 
             <TravelStamp
               text="Boston · Mass. · The delegation · "
+              spin={false}
               className="absolute -top-8 -right-2 size-24 rounded-full bg-canyon text-accent-foreground md:-right-8 md:size-28"
             >
               <Star className="size-5 text-sunbelt" />

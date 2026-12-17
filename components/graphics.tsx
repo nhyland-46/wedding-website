@@ -67,11 +67,12 @@ export function TravelStamp({
   text,
   className,
   children,
-}: SvgProps & { text: string; children?: React.ReactNode }) {
+  spin = true,
+}: SvgProps & { text: string; children?: React.ReactNode; spin?: boolean }) {
   const id = `stamp-${text.replace(/[^a-z]/gi, '').slice(0, 12)}`
   return (
     <div className={cn('relative grid place-items-center', className)} aria-hidden="true">
-      <svg viewBox="0 0 200 200" className="animate-spin-slow absolute inset-0 size-full">
+      <svg viewBox="0 0 200 200" className={cn('absolute inset-0 size-full', spin && 'animate-spin-slow')}>
         <defs>
           <path id={id} d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" />
         </defs>

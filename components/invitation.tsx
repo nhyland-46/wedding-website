@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react'
 import { CONTACT_EMAIL, loveClub, mailtoHref } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
-import { Pine, TravelStamp } from '@/components/graphics'
+import { Pine } from '@/components/graphics'
 
 export function Invitation() {
   return (
@@ -13,20 +13,14 @@ export function Invitation() {
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <Reveal className="flex flex-col gap-4">
           <p className="label text-sunbelt">{loveClub.eyebrow}</p>
-          <h2 id="love-club-title" className="display max-w-5xl text-[clamp(3rem,9vw,8rem)] text-balance">
+          <h2 id="love-club-title" className="display max-w-4xl text-[clamp(2.75rem,7.5vw,6.5rem)] text-balance">
             {loveClub.headline}
           </h2>
         </Reveal>
 
         <div className="mt-14 grid gap-12 md:mt-20 md:grid-cols-12">
           <Reveal className="relative md:col-span-7">
-            <div className="relative bg-basin p-7 text-foreground shadow-[10px_10px_0_var(--sunbelt)] md:-rotate-1 md:p-12">
-              <TravelStamp
-                text="Utah Love Club · Members only · "
-                className="absolute -top-10 -right-2 size-24 rounded-full bg-canyon text-accent-foreground md:-top-12 md:-right-8 md:size-28"
-              >
-                <Pine className="h-8 w-5 text-sunbelt" />
-              </TravelStamp>
+            <div className="relative bg-basin p-7 text-foreground shadow-[10px_10px_0_var(--sunbelt)] md:p-12">
               <p className="label text-canyon">Dear Utah brands I love,</p>
               <div className="mt-6 flex flex-col gap-5 text-lg leading-relaxed text-pretty">
                 {loveClub.paragraphs.map((p) => (
@@ -60,9 +54,6 @@ export function Invitation() {
               ))}
             </ul>
 
-            <p className="leading-relaxed text-pretty text-primary-foreground/85">
-              {'Whether it’s a product for our wedding-party gifts, something fun for the weekend, or a local experience to share with our guests, I’d love to dream something up together.'}
-            </p>
             <p className="text-sm leading-relaxed text-primary-foreground/70">{loveClub.note}</p>
 
             <div className="flex flex-col gap-3">

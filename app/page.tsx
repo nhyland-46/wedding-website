@@ -3,7 +3,7 @@ import { Hero } from '@/components/hero'
 import { Delegation } from '@/components/delegation'
 import { Story } from '@/components/story'
 import { Wedding } from '@/components/wedding'
-import { Marquee } from '@/components/marquee'
+import { ElevationProfile } from '@/components/elevation-profile'
 import { CaseForUtah } from '@/components/case-for-utah'
 import { Invitation } from '@/components/invitation'
 import { Closing } from '@/components/closing'
@@ -20,10 +20,10 @@ export default function Page() {
       <SiteNav />
       <main>
         <Hero />
+        <ElevationProfile />
         <Delegation />
         <Story />
         <Wedding />
-        <Marquee />
         <CaseForUtah />
         <Invitation />
       </main>

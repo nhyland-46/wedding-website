@@ -82,7 +82,7 @@ export function SiteNav() {
                 href={item.href}
                 className={cn(
                   'label relative py-2 after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:scale-x-0 after:bg-current after:transition-transform hover:after:scale-x-100',
-                  item.href === '#collaborate' && (solid ? 'text-canyon' : 'text-sunbelt'),
+                  item.href === '#love-club' && (solid ? 'text-canyon' : 'text-sunbelt'),
                 )}
               >
                 {item.label}
@@ -109,15 +109,15 @@ export function SiteNav() {
         className="fixed inset-x-0 top-16 bottom-0 bg-primary text-primary-foreground md:hidden"
       >
         <ul className="flex flex-col gap-2 px-6 pt-10">
-          {navItems.map((item, i) => (
+          {navItems.map((item) => (
             <li key={item.href} className="border-b border-primary-foreground/20">
               <a
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="display flex items-baseline justify-between py-5 text-5xl"
+                className="display flex items-baseline justify-between gap-4 py-4 text-4xl"
               >
                 {item.label}
-                <span className="label text-sunbelt">{['SLC', 'JUNE 2028', 'BOS → SLC', 'SAY HI'][i]}</span>
+                <span className="label shrink-0 text-sunbelt">{item.tag}</span>
               </a>
             </li>
           ))}
