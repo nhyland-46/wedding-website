@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import { about, images, type SiteImage } from '@/lib/content'
 import { Reveal } from '@/components/reveal'
-import { MountainRidge, Sunburst } from '@/components/graphics'
 
 const memories: { image: SiteImage; caption: string; tilt: string; position?: string }[] = [
   { image: images.usSnowshoe, caption: 'Shoreline Trail, over the city', tilt: '-rotate-2', position: 'object-[center_75%]' },
@@ -19,13 +18,9 @@ export function Story() {
         <Reveal className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-4">
             <p className="label text-canyon">{about.eyebrow}</p>
-            <h2 id="about-title" className="display max-w-5xl text-[clamp(3rem,8.5vw,7.5rem)] text-balance">
+            <h2 id="about-title" className="display max-w-4xl text-[clamp(2.75rem,7vw,6rem)] text-balance">
               {about.headline}
             </h2>
-          </div>
-          <div aria-hidden="true" className="hidden items-end gap-3 md:flex">
-            <MountainRidge className="h-10 w-28 text-primary" />
-            <Sunburst className="animate-sun size-14 text-canyon" />
           </div>
         </Reveal>
 
@@ -54,7 +49,7 @@ export function Story() {
             {memories.map((m, i) => (
               <Reveal as="li" key={m.image.src} delay={(i % 3) * 100} className={m.tilt}>
                 <figure className="flex flex-col gap-2 bg-background p-2 pb-3 shadow-[0_14px_30px_-16px_color-mix(in_oklab,var(--wasatch)_55%,transparent)] ring-1 ring-primary/10">
-                  <div className="vintage-print relative aspect-[4/5] overflow-hidden">
+                  <div className="relative aspect-[4/5] overflow-hidden">
                     <Image
                       src={m.image.src || '/placeholder.svg'}
                       alt={m.image.alt}

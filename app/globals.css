@@ -124,7 +124,7 @@
 
   /* Faded film look for photography */
   .film {
-    filter: sepia(0.28) saturate(1.15) contrast(1.06) brightness(0.98) hue-rotate(-6deg);
+    filter: sepia(0.12) saturate(1.05) contrast(1.03);
   }
 
   /* Faded Kodachrome print: warm wash, soft vignette, grain on top */
@@ -163,8 +163,8 @@
       'SOFT' 100,
       'WONK' 1,
       'opsz' 144;
-    letter-spacing: -0.035em;
-    line-height: 0.84;
+    letter-spacing: -0.025em;
+    line-height: 0.92;
   }
   .display-upright {
     font-style: normal;

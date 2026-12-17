@@ -5,22 +5,38 @@
 
 export const CONTACT_EMAIL = 'hello@utahiscool.com'
 
+/** Rounded on purpose: published figures for SLC range from 4,226 to 4,330 ft. */
+export const elevation = {
+  boston: { label: 'Boston', feet: 'sea level', short: '0 ft' },
+  slc: { label: 'Salt Lake City', feet: '4,300 ft', short: '4,300 ft' },
+  hiddenPeak: { label: 'Hidden Peak, Snowbird', feet: '11,000 ft', short: '11,000 ft' },
+}
+
+export const couple = { bride: 'Ella', groom: 'Nick', names: 'Ella & Nick' }
+
+/**
+ * TODO(Ella & Nick): once the date is set, change `date` to e.g. 'June 17, 2028'
+ * and set `isExact` to true. Every date on the site reads from here, and the
+ * "exact date coming soon" note in the wedding section disappears.
+ */
+export const weddingDate = { date: 'June 2028', isExact: false }
+
 export const site = {
   name: 'UTAH IS COOL.',
   headline: 'A WEDDING TO CHANGE YOUR ALTITUDE.',
   secondary: 'FROM BOSTON TO THE BEEHIVE STATE.',
-  dateline: 'June 2028 · Salt Lake City, Utah',
-  location: 'JUNE 2028 · SALT LAKE CITY, UTAH',
+  dateline: `${couple.names} · ${weddingDate.date} · Salt Lake City, Utah`,
+  location: `${weddingDate.date} · Salt Lake City, Utah`,
   supporting:
     'A Salt Lake girl, a very Boston family, and one wedding weekend to show them what they’ve been missing.',
 }
 
 export const navItems = [
-  { label: 'The Delegation', href: '#delegation' },
-  { label: 'About Me', href: '#about' },
-  { label: 'The Wedding', href: '#wedding' },
-  { label: 'The Case', href: '#case' },
-  { label: 'Love Club', href: '#love-club' },
+  { label: 'The in-laws', href: '#delegation', tag: 'BOS' },
+  { label: 'About me', href: '#about', tag: 'SLC' },
+  { label: 'The wedding', href: '#wedding', tag: weddingDate.date },
+  { label: 'The case', href: '#case', tag: 'Five reasons' },
+  { label: 'Love Club', href: '#love-club', tag: 'Say hi' },
 ]
 
 export type SiteImage = {
@@ -158,60 +174,60 @@ export const images = {
 } satisfies Record<string, SiteImage>
 
 export const delegation = {
-  eyebrow: 'Exhibit A',
-  headline: 'MEET MY FUTURE IN-LAWS.',
+  eyebrow: 'Boston, Massachusetts · roughly sea level',
+  headline: 'Meet my future in-laws.',
   caption: 'The Boston delegation.',
   opening: [
-    'The Hylands have lived in Boston since the Irish Potato Famine. Okay, maybe not literally, but every generation seems to have fallen a little more in love with the place.',
-    'And honestly, I get it. Boston has history, charm, great sports teams, and some pretty strong opinions about itself.',
+    'The Hylands have been in Boston since roughly the Irish Potato Famine. Maybe not literally, but every generation seems to love the place a little harder than the last.',
+    'I get it. Boston has the history, the teams, and a lot of opinions about itself.',
   ],
-  problem: 'But there’s just one problem. They occasionally have things to say about MY city.',
+  problem: 'It also has a few opinions about my city.',
   questions: [
     'Did you go to church all day every day?',
     'I heard beer is illegal there!',
     'What did you even do in Utah?',
   ],
   closing: [
-    'I love them dearly. But I think it’s time we set the record straight.',
-    'So, in June 2028, I’m bringing everyone to Salt Lake City for our wedding. And I have one goal: to show them just how incredible Utah really is.',
+    'I love every one of them. I also have answers. (No. No, it isn’t. Where do I start?)',
+    'In June 2028 the whole family is coming 2,000 miles west and about 4,300 feet up for our wedding. I get one weekend to make my case.',
   ],
-  signoff: 'Consider this my official attempt to change a few minds.',
+  signoff: 'This website is my opening argument.',
 }
 
 export const about = {
-  headline: 'A LITTLE ABOUT ME. A LOT ABOUT UTAH.',
-  eyebrow: 'Born and raised. Still repping.',
+  headline: 'A little about me, a lot about Utah.',
+  eyebrow: 'Salt Lake City · about 4,300 ft',
   intro:
-    'I was born and raised in Salt Lake City, with family roots dating back to one of the city’s founding pioneers. I didn’t just move here. I’ve got a little history with this place.',
+    'I was born and raised in Salt Lake City, and my family goes back to one of the pioneers who founded it. I didn’t move here. I’m from here, a few generations deep.',
   loves: [
     'For the mountains that constantly hug me and remind me there are things so much bigger than my own little life.',
     'For the countless cups of coffee that got me through late-night study sessions and college exams.',
     'For the nights spent grooving to my favorite bands at Kilby Court.',
-    'For the ski days, canyon drives, neighborhood spots, summer evenings, and all the little things that make this place feel like home.',
+    'For snowshoeing the Shoreline Trail with the whole valley underneath, dinner at Log Haven in a snowstorm, and the long drive south to stand under Delicate Arch.',
   ],
   outro: [
-    'I’ve lived on the East Coast and now call San Francisco home, but I’ll always rep Salt Lake City.',
-    'It’s the place that made me, and I can’t wait to show the people I love why it means so much to me.',
+    'I’ve lived on the East Coast, and these days I live in San Francisco. Salt Lake is still the answer when someone asks where I’m from.',
+    'Next June, the people I love finally get the tour.',
   ],
 }
 
 export const wedding = {
-  eyebrow: 'The Main Event · June 2028 · Salt Lake City, Utah',
-  headline: 'A WEDDING TO CHANGE YOUR ALTITUDE.',
+  eyebrow: `The wedding · ${weddingDate.date} · up in the foothills`,
+  dateNote: 'Exact date coming soon. Hold the month.',
+  headline: 'The Orangerie at Red Butte Garden.',
   venue: 'The Orangerie at Red Butte Garden',
-  intro: 'We’re getting married at the Orangerie at Red Butte Garden.',
+  intro: 'We’re getting married in the foothills above the University of Utah, at the Orangerie at Red Butte Garden.',
   paragraphs: [
-    'It’s always been one of those magical places to me. My mom and I used to joke about how wonderful it would be if I got married there someday. And now, somehow, that’s actually happening.',
-    'Getting to celebrate somewhere that has always felt so special to me, surrounded by our favorite people, is pretty wonderful.',
+    'It has always been one of my places. My mom and I used to joke about how great it would be if I got married there someday, the kind of joke you make knowing it won’t happen.',
   ],
-  quote: 'My mom and I used to joke about it. Now, somehow, it’s actually happening.',
+  quote: 'We used to joke about it. Now it’s on the invitation.',
   beyond: [
-    'But I’m also excited about everything surrounding the wedding.',
-    'The mountains. The coffee. The local businesses. The food. The music. The sports. The little corners of the city that I can’t wait to show everyone.',
-    'Especially my future in-laws.',
+    'Then there’s the rest of the weekend.',
+    'Coffee at a few places I’ve been saving. A show at Kilby Court. A Salt Lake Bees game, since the Jazz and the Mammoth will be on summer break. At least one canyon drive with the windows down.',
+    'All of it planned with one particular family in mind.',
   ],
   closer:
-    'This is more than a wedding weekend. It’s my chance to bring everyone to the place I grew up and share the Utah I know and love.',
+    'So yes, it’s a wedding. It’s also the Salt Lake tour I’ve been planning since the first time someone asked me if beer was illegal here.',
 }
 
 export type CaseCard = {
@@ -222,63 +238,53 @@ export type CaseCard = {
 }
 
 export const caseForUtah = {
-  eyebrow: 'In case you need a little convincing',
-  headline: 'THE CASE FOR UTAH.',
-  intro: 'I’m not saying everyone has to move here. I’m just saying you should probably give it a chance.',
+  eyebrow: 'Five reasons, with evidence',
+  headline: 'The case for Utah.',
+  intro: 'Nobody has to move here. I’d just like a fair hearing.',
   cards: [
     {
       title: 'The Mountains',
-      body: 'The Wasatch are practically in our backyard. A morning hike, a canyon drive, a powder day at Snowbird.',
+      body: 'The Wasatch start where the city stops. You can be on a trail before your coffee cools, and on the right winter morning you drive up out of the fog into a day like this one.',
       image: images.inversionPeaks,
       extras: [images.zionHike, images.summerCanyon, images.skiChute, images.skiRidge],
     },
     {
       title: 'The Coffee',
-      body: 'Yes, we have good coffee. Really good coffee. I have a few places in mind.',
+      // TODO(Ella): name the actual spots once picked. Naming two or three makes this card land.
+      body: 'Yes, we have coffee. It got me through every finals week I ever had, and I have a short list of places I’m making everyone try.',
       image: images.coffee,
     },
     {
       title: 'The Music & Culture',
-      body: 'Kilby Court, neighborhood restaurants, breweries, patios, and local shops. So much more than people give it credit for.',
+      body: 'Kilby Court is a sticker-covered shed off an alley where I’ve seen some of my favorite bands up close. Also: breweries. Real ones. Legal ones.',
       image: images.kilbyCourtyard,
     },
     {
       title: 'The Sports',
-      body: 'The Utah Mammoth, the Utah Jazz, and the Salt Lake Bees. Plenty of reasons to cheer on the home team.',
+      body: 'We have the Jazz, we have the Mammoth now, and in June we have the Bees. Bring your Red Sox cap. I’ll allow it for one night.',
       image: images.hockeyArena,
       extras: [images.hockeySelfie, images.jazzGame],
     },
     {
       title: 'The Little Things',
-      body: 'Mountain air, the sunsets, the people, and being in the middle of the city and surrounded by mountains in no time.',
+      body: 'Streets numbered on a grid, so even a Bostonian can’t get lost. Sunsets out over the lake. Downtown and the mountains in the same afternoon.',
       image: images.skyline,
     },
   ] satisfies CaseCard[],
-  closer: 'I could go on. And I probably will.',
+  closer: 'That’s the short list. Ask me for the long one at the reception.',
 }
 
-export const marqueeWords = [
-  'A Wedding to Change Your Altitude',
-  'Red Butte Garden',
-  'June 2028',
-  'From Boston to the Beehive State',
-  'Yes, We Have Coffee',
-  'Kilby Court',
-  'Go Mammoth',
-  'Go Jazz',
-  'Go Bees',
-]
 
 export const loveClub = {
   eyebrow: 'Help me show them what they’re missing',
-  headline: 'THE UTAH LOVE CLUB.',
+  headline: 'The Utah Love Club.',
   paragraphs: [
-    'One of the things I’m most excited about is introducing our friends and family to the Utah businesses and brands that I genuinely love.',
-    'As I put together gifts for our ten-person wedding party and plan little touches throughout the wedding weekend, I’d love to include products and experiences from some of my favorite local brands.',
-    'I want our guests to leave knowing more than just where we got married. I want them to remember the places, products, and experiences that made them fall a little in love with Utah, too.',
+    'Half the fun of this weekend is introducing our people to the Utah businesses I already can’t shut up about.',
+    'I’m putting together gifts for a ten-person wedding party and planning small touches all weekend, and I’d like as much of it as possible to come from here.',
+    'When our guests fly home, I want them to remember where we got married, and also the coffee they keep thinking about and the thing in their bag they have to explain to their friends.',
   ],
   closer:
-    'So, if you’re a Utah brand that I’m already excited to rep, I’d love to have you be part of the celebration.',
+    'If you’re one of the Utah brands I already rave about, I’d love to have you at the party.',
   ways: [
     { title: 'Wedding party gifts', body: 'Something for the ten people standing next to us.', featured: true },
     { title: 'Something fun for the weekend', body: 'A little Utah tucked into the celebration.' },
@@ -286,14 +292,15 @@ export const loveClub = {
   ],
   note: 'This is a personal project, a wedding, and a pretty enthusiastic attempt to show people what makes Utah special.',
   ctaPrompt: 'Want to help me make my case?',
-  cta: 'LET’S TALK UTAH.',
+  cta: 'Let’s talk Utah.',
   emailSubject: 'UTAH IS COOL. — Let’s talk Utah',
   emailBody:
     'Hi!\n\nWe saw UTAH IS COOL. and would love to be part of the celebration.\n\nBusiness name:\nWhat we’re thinking:\n\n',
 }
 
 export const closing = {
-  line: 'Come for the wedding. Leave with a little more Utah in your heart.',
+  headline: 'See you at 4,300 feet.',
+  line: 'Pack a jacket for the canyon and an open mind for everything else.',
 }
 
 export function mailtoHref() {
